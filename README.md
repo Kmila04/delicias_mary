@@ -21,7 +21,7 @@ Institución Universitaria Antonio José Camacho, Tecnología en Sistemas de Inf
 8. [Estructura del proyecto](#8-estructura-del-proyecto)
 9. [Rutas](#9-rutas)
 10. [Limitaciones conocidas](#10-limitaciones-conocidas)
-11. [Documento del proyecto](#11-documento-del-proyecto)
+
 
 ---
 
@@ -39,9 +39,9 @@ Institución Universitaria Antonio José Camacho, Tecnología en Sistemas de Inf
 | Comanda (mesero) | Armar los platos de cada cliente (principio y proteína obligatorios, acompañamientos, adicionales y observaciones, con el arroz incluido), agregar productos del menú fijo y enviar el pedido a la cocina. El pedido se puede editar mientras siga pendiente | RF-03, RF-06, RF-07 |
 | Cocina (cocinero) | Pantalla con los pedidos del más viejo al más nuevo, que se actualiza sola cada 20 segundos. El cocinero los pasa de *pendiente* a *en preparación* y a *listo*. Los pedidos con 15 minutos o más de espera se marcan en rojo | RF-04 |
 | Entrega y pedidos de una mesa | El mesero marca como entregados los pedidos listos. Se ven los pedidos de cada mesa y se pueden cancelar los que sigan pendientes | RF-08, RF-12 |
-| Caja (administrador) | Mesas por cobrar con su total, cobro con efectivo (calcula el cambio), Nequi o tarjeta, factura del cobro y ventas del día por medio de pago. Al cobrar, la mesa queda disponible | Adicional |
+| Caja (administrador) | Mesas por cobrar con su total, cobro con efectivo (calcula el cambio), Nequi o tarjeta, factura del cobro y ventas del día por medio de pago. Al cobrar, la mesa queda disponible | RF-13 ,RF-14, RF-15 |
 
-> Los códigos RF corresponden a los requerimientos del documento del proyecto. "Adicional" marca lo que se construyó por fuera de esos requerimientos.
+
 
 **Permisos por rol:**
 
