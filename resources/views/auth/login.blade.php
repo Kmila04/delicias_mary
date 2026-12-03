@@ -39,7 +39,7 @@
                 </div>
 
                 <div>
-                    <p class="fs-3 fw-medium mb-2">Comida casera,<br>servicio en orden.</p>
+                    <p class="fs-3 fw-medium mb-2">Sabor que conquista,<br>servicio que enamora.</p>
                     <p class="mb-0" style="color: #d9c9bd">Mesas, comandas, cocina y caja en un solo lugar.</p>
                 </div>
 

@@ -324,7 +324,9 @@ resources/views/
     └── factura.blade.php         Factura
 
 routes/web.php                    Rutas de la aplicación
-delicias_estructura.sql           Script completo de la base de datos
+storage/documents/
+├── delicias_estructura.sql       Script completo de la base de datos
+└── proyecto_delicias_mary.docx   Documento del proyecto
 ```
 
 **Inicio para mesero y cocinero:** la versión con el resumen por rol está en la carpeta `inicio-mesero-cocinero/`. Para usarla, reemplaza en el proyecto `app/Http/Controllers/LoginController.php` y `resources/views/inicio.blade.php` por los de esa carpeta. No hay que cambiar rutas ni la base de datos.
@@ -401,3 +403,14 @@ delicias_estructura.sql           Script completo de la base de datos
 - **La interfaz necesita internet** para cargar Bootstrap desde el CDN.
 
 ---
+
+## 11. Documentación
+
+La carpeta `storage/documents/` contiene los archivos de entrega del proyecto:
+
+| Archivo | Contenido |
+|---|---|
+| `delicias_estructura.sql` | Script completo de la base de datos (estructura y datos de ejemplo) |
+| `proyecto_delicias_mary.docx` | Documento del proyecto: requerimientos, diagramas y especificación |
+
+Para importar la base de datos, usa el script de esta carpeta como se explica en la sección 4.
